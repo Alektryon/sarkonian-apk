@@ -8,7 +8,7 @@ Android version of the **Sarkonian Mesh-Tag Calculator**, a tool that calculates
 
 ### Installing on your phone
 
-1. Open the link above on your Android phone and download `MeshTag-v1.0.apk`.
+1. Open the link above on your Android phone and download `MeshTag-v1.1.apk`.
 2. Open the downloaded file. Android will ask you to allow installing apps from your browser or file manager. Allow it once.
 3. If Google Play Protect shows a warning, tap **More details → Install anyway**. This is normal for apps distributed outside the Play Store.
 
